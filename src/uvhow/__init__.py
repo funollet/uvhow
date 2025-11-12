@@ -213,6 +213,15 @@ def detect_uv_installation() -> Optional[UvInstallation]:
                 upgrade_command="pipx upgrade uv",
             )
 
+        # mise
+        if "/.local/share/mise/installs/uv" in path_str:
+            return UvInstallation(
+                path=uv_path,
+                version=version,
+                method="mise",
+                upgrade_command="mise upgrade uv",
+            )
+
         # Virtual environment pip
         if any(
             venv in path_str for venv in ["/venv/bin/uv", "/env/bin/uv", "/.venv/bin/uv", "/.env/bin/uv"]

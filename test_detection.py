@@ -41,7 +41,10 @@ def test_detection_logic():
         ('/home/user/.local/share/pipx/venvs/uv/bin/uv', False, 'pipx'),
         ('/Users/user/.local/share/pipx/venvs/uv/bin/uv', False, 'pipx'),
         ('/opt/pipx/venvs/uv/bin/uv', False, 'pipx'),
-        
+
+        ('/home/user/.local/share/mise/installs/uv/bin/uv', False, 'mise'),
+        ('/Users/user/.local/share/mise/installs/uv/bin/uv', False, 'mise'),
+
         ('/project/.venv/bin/uv', False, 'pip (virtual environment)'),
         ('/home/user/project/venv/bin/uv', False, 'pip (virtual environment)'),
         ('/workspace/.env/bin/uv', False, 'pip (virtual environment)'),
